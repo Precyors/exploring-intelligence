@@ -8,7 +8,7 @@
 
 Look at the duck-rabbit illusion below.
 
-![Duck-rabbit illusion](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Duck-Rabbit_illusion.jpg/640px-Duck-Rabbit_illusion.jpg)
+![Duck-rabbit illusion](https://upload.wikimedia.org/wikipedia/commons/8/8a/Duck-Rabbit_illusion.jpg)
 
 It is one image, but it can be interpreted as two different animals.
 
